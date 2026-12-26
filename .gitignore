@@ -1,0 +1,17 @@
+# Fichiers sources locaux volumineux / de référence (non publiés)
+All Fakemons.pptx
+Bulbizarre — Poképédia.htm
+Bulbizarre — Poképédia_files/
+
+# Dépendances & build
+app/node_modules/
+app/dist/
+
+# Images EMF incompatibles web et fichier seed de réinitialisation
+app/public/images/*.emf
+app/src/data/fakemons.seed.json
+
+# Fichiers système / logs
+.DS_Store
+Thumbs.db
+*.log
