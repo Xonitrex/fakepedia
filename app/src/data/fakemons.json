@@ -53,12 +53,12 @@
         "condition": "Niveau 16"
       },
       {
-        "species": "Tyranaïga",
+        "species": "Spinaïga",
         "condition": "Niveau 36"
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image5.jpeg",
+    "image": "/images/vegetus_v2_1798388272721.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -119,12 +119,12 @@
         "condition": "Niveau 16"
       },
       {
-        "species": "Tyranaïga",
+        "species": "Spinaïga",
         "condition": "Niveau 36"
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image7.jpeg",
+    "image": "/images/fougerodon_v2_1798388282207.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -136,7 +136,7 @@
     "slideNumber": 3,
     "dexNumber": 3,
     "dexDisplay": "003",
-    "name": "Tyranaïga",
+    "name": "Spinaïga",
     "englishName": "",
     "japaneseName": "",
     "category": "Pokémon Fakemon",
@@ -186,12 +186,12 @@
         "condition": "Niveau 16"
       },
       {
-        "species": "Tyranaïga",
+        "species": "Spinaïga",
         "condition": "Niveau 36"
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image8.jpeg",
+    "image": "/images/spinor_al_v3_1798388288084.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -257,7 +257,7 @@
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image10.jpeg",
+    "image": "/images/lavapelte_v3_1798377492418.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -323,7 +323,7 @@
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image11.jpeg",
+    "image": "/images/magmarmure_v3_1798377502763.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -390,7 +390,7 @@
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image12.jpeg",
+    "image": "/images/volcablind_v5_1798377579024.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -812,11 +812,11 @@
     ],
     "abilities": [
       {
-        "name": "Herbivore",
+        "name": "Cœur de Coq",
         "isHidden": false
       },
       {
-        "name": "Toxitouche",
+        "name": "Chanceux",
         "isHidden": true
       }
     ],
@@ -827,12 +827,12 @@
       "raw": "50 % femelle ; 50 % mâle"
     },
     "stats": {
-      "hp": 0,
-      "atk": 0,
-      "def": 0,
-      "spa": 0,
-      "spd": 0,
-      "spe": 0
+      "hp": 40,
+      "atk": 45,
+      "def": 30,
+      "spa": 30,
+      "spd": 30,
+      "spe": 35
     },
     "height": "",
     "weight": "",
@@ -848,12 +848,12 @@
         "condition": ""
       },
       {
-        "species": "Poulaupoing",
-        "condition": "Niveau 14"
+        "species": "Poulopoing",
+        "condition": "Niveau 16"
       },
       {
         "species": "Coqautain",
-        "condition": "Niveau 30"
+        "condition": "Niveau 34"
       }
     ],
     "evolutionNote": "",
@@ -1075,11 +1075,11 @@
         "isHidden": false
       },
       {
-        "name": "Fermeté",
+        "name": "Mue",
         "isHidden": false
       },
       {
-        "name": "Anti-Bruit",
+        "name": "Absorbe-Terre",
         "isHidden": true
       }
     ],
@@ -1090,11 +1090,11 @@
       "raw": "50/50"
     },
     "stats": {
-      "hp": 50,
-      "atk": 55,
-      "def": 45,
-      "spa": 30,
-      "spd": 40,
+      "hp": 55,
+      "atk": 51,
+      "def": 71,
+      "spa": 46,
+      "spd": 47,
       "spe": 55
     },
     "height": "",
@@ -1112,7 +1112,7 @@
       },
       {
         "species": "Masquartz",
-        "condition": "Niveau 20"
+        "condition": "Niveau 21"
       }
     ],
     "evolutionNote": "",
@@ -1138,15 +1138,15 @@
     ],
     "abilities": [
       {
-        "name": "Coque Armure",
+        "name": "Intimidation",
         "isHidden": false
       },
       {
-        "name": "Fermeté",
+        "name": "Mue",
         "isHidden": false
       },
       {
-        "name": "Anti-Bruit",
+        "name": "Absorbe-Terre",
         "isHidden": true
       }
     ],
@@ -1157,12 +1157,12 @@
       "raw": "50/50"
     },
     "stats": {
-      "hp": 65,
-      "atk": 65,
-      "def": 60,
-      "spa": 55,
-      "spd": 60,
-      "spe": 60
+      "hp": 78,
+      "atk": 82,
+      "def": 90,
+      "spa": 80,
+      "spd": 70,
+      "spe": 75
     },
     "height": "",
     "weight": "",
@@ -1179,7 +1179,7 @@
       },
       {
         "species": "Masquartz",
-        "condition": "Niveau 20"
+        "condition": "Niveau 21"
       }
     ],
     "evolutionNote": "",
@@ -1691,7 +1691,7 @@
     "slideNumber": 31,
     "dexNumber": 14,
     "dexDisplay": "014",
-    "name": "Poulaupoing",
+    "name": "Poulopoing",
     "englishName": "",
     "japaneseName": "",
     "category": "Pokémon Fakemon",
@@ -1716,19 +1716,19 @@
       "raw": "50/50"
     },
     "stats": {
-      "hp": 0,
-      "atk": 0,
-      "def": 0,
-      "spa": 0,
-      "spd": 0,
-      "spe": 0
+      "hp": 74,
+      "atk": 68,
+      "def": 62,
+      "spa": 40,
+      "spd": 44,
+      "spe": 52
     },
     "height": "",
     "weight": "",
     "heldItem": "",
     "eggGroups": [],
     "color": "",
-    "etymology": "*Poulaupoing* vient de \"**poul**e **au po**t\" et **poing**.",
+    "etymology": "*Poulaupoing* vient de \"**poul**e au **po**t\" et **poing**.",
     "description": "",
     "descriptionRaw": "",
     "evolutions": [
@@ -1737,12 +1737,12 @@
         "condition": ""
       },
       {
-        "species": "Poulaupoing",
-        "condition": "Niveau 14"
+        "species": "Poulopoing",
+        "condition": "Niveau 16"
       },
       {
         "species": "Coqautain",
-        "condition": "Niveau 30"
+        "condition": "Niveau 34"
       }
     ],
     "evolutionNote": "",
@@ -1783,12 +1783,12 @@
       "raw": "50/50 (variation apparente)"
     },
     "stats": {
-      "hp": 83,
-      "atk": 94,
-      "def": 76,
-      "spa": 70,
-      "spd": 76,
-      "spe": 96
+      "hp": 101,
+      "atk": 96,
+      "def": 84,
+      "spa": 60,
+      "spd": 67,
+      "spe": 77
     },
     "height": "",
     "weight": "",
@@ -1804,12 +1804,12 @@
         "condition": ""
       },
       {
-        "species": "Poulaupoing",
-        "condition": "Niveau 14"
+        "species": "Poulopoing",
+        "condition": "Niveau 16"
       },
       {
         "species": "Coqautain",
-        "condition": "Niveau 30"
+        "condition": "Niveau 34"
       }
     ],
     "evolutionNote": "",
@@ -1998,7 +1998,7 @@
       }
     ],
     "evolutionNote": "",
-    "image": "/images/image52.jpeg",
+    "image": "/images/babylopode_v5_1798406195643.png",
     "altImages": [],
     "moves": [],
     "locations": "",
@@ -2020,7 +2020,7 @@
     ],
     "abilities": [
       {
-        "name": "Point Poison",
+        "name": "Impudence",
         "isHidden": false
       },
       {
