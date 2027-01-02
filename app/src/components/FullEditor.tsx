@@ -1,9 +1,10 @@
 import React, { useState } from 'react';
 import { Check, Copy, ImagePlus, Plus, Trash2, X } from 'lucide-react';
-import type { Fakemon, MoveEntry } from '../types/fakemon';
-import { ALL_TYPES, STAT_COLORS, getBst } from '../data/types';
+import type { Fakemon } from '../types/fakemon';
+import { STAT_COLORS, getBst } from '../data/types';
 import { TypePicker } from './TypeBadge';
 import { FakemonImg } from './FakemonImg';
+import { MovesEditor } from './MovesEditor';
 
 interface FullEditorProps {
   fakemon: Fakemon;
@@ -496,57 +497,11 @@ export const FullEditor: React.FC<FullEditorProps> = ({
 
       {/* MOVES */}
       {tab === 'moves' && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-          {draft.moves.length > 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: '64px 1.6fr 120px 100px 64px 64px 56px 34px', gap: 6, fontSize: 11.5, fontWeight: 700, color: '#475569' }}>
-              <span>Niv.</span>
-              <span>Capacité</span>
-              <span>Type</span>
-              <span>Catégorie</span>
-              <span>Puiss.</span>
-              <span>Préc.</span>
-              <span>PP</span>
-              <span />
-            </div>
-          )}
-          {draft.moves.map((mv, idx) => (
-            <div key={idx} style={{ display: 'grid', gridTemplateColumns: '64px 1.6fr 120px 100px 64px 64px 56px 34px', gap: 6, alignItems: 'center' }}>
-              <input className="form-input" value={mv.level} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], level: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <input className="form-input" value={mv.name} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], name: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <select className="form-select" value={mv.type} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], type: e.target.value }; setDraft({ ...draft, moves: n }); }}>
-                {ALL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
-              </select>
-              <select className="form-select" value={mv.category} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], category: e.target.value as MoveEntry['category'] }; setDraft({ ...draft, moves: n }); }}>
-                <option value="Physique">Physique</option>
-                <option value="Spécial">Spécial</option>
-                <option value="Statut">Statut</option>
-              </select>
-              <input className="form-input" value={mv.power} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], power: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <input className="form-input" value={mv.accuracy} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], accuracy: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <input className="form-input" value={mv.pp} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], pp: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <button type="button" className="btn btn-danger btn-sm" onClick={() => setDraft({ ...draft, moves: draft.moves.filter((_, i) => i !== idx) })}>
-                <Trash2 size={12} />
-              </button>
-            </div>
-          ))}
-          <div>
-            <button
-              type="button"
-              className="btn btn-sm"
-              onClick={() =>
-                setDraft({
-                  ...draft,
-                  moves: [
-                    ...draft.moves,
-                    { level: '1', name: '', type: draft.types[0] || 'Normal', category: 'Physique', power: '40', accuracy: '100', pp: '35' },
-                  ],
-                })
-              }
-            >
-              <Plus size={13} /> Ajouter une capacité
-            </button>
-          </div>
-        </div>
+        <MovesEditor
+          moves={draft.moves}
+          defaultType={draft.types[0] || 'Normal'}
+          onChange={(moves) => setDraft({ ...draft, moves })}
+        />
       )}
 
       {/* IMAGES & NOTES */}

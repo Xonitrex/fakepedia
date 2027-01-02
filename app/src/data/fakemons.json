@@ -60,7 +60,116 @@
     "evolutionNote": "",
     "image": "/images/vegetus_v2_1798388272721.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Griffe",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "Départ",
+        "name": "Groz'Yeux",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "6",
+        "name": "Feuillage",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "40"
+      },
+      {
+        "level": "12",
+        "name": "Morsure",
+        "type": "Ténèbres",
+        "category": "Physique",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "25"
+      },
+      {
+        "level": "15",
+        "name": "Tranch'Herbe",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "55",
+        "accuracy": "95",
+        "pp": "25"
+      },
+      {
+        "level": "18",
+        "name": "Pouvoir Antique",
+        "type": "Roche",
+        "category": "Spécial",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "5"
+      },
+      {
+        "level": "22",
+        "name": "Éclate Griffe",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "75",
+        "accuracy": "95",
+        "pp": "10"
+      },
+      {
+        "level": "26",
+        "name": "Grimace",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "31",
+        "name": "Canon Graine",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "34",
+        "name": "Mâchouille",
+        "type": "Ténèbres",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "39",
+        "name": "Mania",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "42",
+        "name": "Aiguisage",
+        "type": "Ténèbres",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "15"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "table"
@@ -126,7 +235,116 @@
     "evolutionNote": "",
     "image": "/images/fougerodon_v2_1798388282207.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Griffe",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "Départ",
+        "name": "Groz'Yeux",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "6",
+        "name": "Feuillage",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "40"
+      },
+      {
+        "level": "12",
+        "name": "Morsure",
+        "type": "Ténèbres",
+        "category": "Physique",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "25"
+      },
+      {
+        "level": "15",
+        "name": "Tranch'Herbe",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "55",
+        "accuracy": "95",
+        "pp": "25"
+      },
+      {
+        "level": "20",
+        "name": "Pouvoir Antique",
+        "type": "Roche",
+        "category": "Spécial",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "5"
+      },
+      {
+        "level": "24",
+        "name": "Éclate Griffe",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "75",
+        "accuracy": "95",
+        "pp": "10"
+      },
+      {
+        "level": "28",
+        "name": "Grimace",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "33",
+        "name": "Canon Graine",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "36",
+        "name": "Mâchouille",
+        "type": "Ténèbres",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "41",
+        "name": "Mania",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "44",
+        "name": "Aiguisage",
+        "type": "Ténèbres",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "15"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "table"
@@ -193,7 +411,152 @@
     "evolutionNote": "",
     "image": "/images/spinor_al_v3_1798388288084.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Griffe",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "Départ",
+        "name": "Groz'Yeux",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "Départ",
+        "name": "Crocs Éclair",
+        "type": "Électrik",
+        "category": "Physique",
+        "power": "65",
+        "accuracy": "95",
+        "pp": "15"
+      },
+      {
+        "level": "6",
+        "name": "Feuillage",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "40"
+      },
+      {
+        "level": "12",
+        "name": "Morsure",
+        "type": "Ténèbres",
+        "category": "Physique",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "25"
+      },
+      {
+        "level": "15",
+        "name": "Tranch'Herbe",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "55",
+        "accuracy": "95",
+        "pp": "25"
+      },
+      {
+        "level": "20",
+        "name": "Pouvoir Antique",
+        "type": "Roche",
+        "category": "Spécial",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "5"
+      },
+      {
+        "level": "24",
+        "name": "Éclate Griffe",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "75",
+        "accuracy": "95",
+        "pp": "10"
+      },
+      {
+        "level": "28",
+        "name": "Grimace",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "33",
+        "name": "Canon Graine",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "Départ / Évolution",
+        "name": "Crocs Givre",
+        "type": "Glace",
+        "category": "Physique",
+        "power": "65",
+        "accuracy": "95",
+        "pp": "15"
+      },
+      {
+        "level": "38",
+        "name": "Mâchouille",
+        "type": "Ténèbres",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "43",
+        "name": "Mania",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "46",
+        "name": "Aiguisage",
+        "type": "Ténèbres",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "15"
+      },
+      {
+        "level": "51",
+        "name": "Bise Glaciaire",
+        "type": "Glace",
+        "category": "Physique",
+        "power": "100",
+        "accuracy": "85",
+        "pp": "10"
+      },
+      {
+        "level": "57",
+        "name": "Mégafouet",
+        "type": "Plante",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "85",
+        "pp": "10"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "table"
@@ -817,6 +1180,10 @@
       },
       {
         "name": "Chanceux",
+        "isHidden": false
+      },
+      {
+        "name": "Technicien",
         "isHidden": true
       }
     ],
@@ -849,17 +1216,144 @@
       },
       {
         "species": "Poulopoing",
-        "condition": "Niveau 16"
+        "condition": "Niveau 14"
       },
       {
         "species": "Coqautain",
-        "condition": "Niveau 34"
+        "condition": "Niveau 35"
       }
     ],
     "evolutionNote": "",
     "image": "/images/coquinet_v4_1798227520133.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Écras'Face",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "Départ",
+        "name": "Groz'Yeux",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "7",
+        "name": "Regard Touchant",
+        "type": "Fée",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "10",
+        "name": "Picpic",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "35",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "13",
+        "name": "Furie",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "15",
+        "accuracy": "85",
+        "pp": "20"
+      },
+      {
+        "level": "15",
+        "name": "Double Volée",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "19",
+        "name": "Souplesse",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "75",
+        "pp": "20"
+      },
+      {
+        "level": "25",
+        "name": "Détection",
+        "type": "Combat",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "5"
+      },
+      {
+        "level": "31",
+        "name": "Plumo-Queue",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "25",
+        "accuracy": "85",
+        "pp": "10"
+      },
+      {
+        "level": "35",
+        "name": "Vendetta",
+        "type": "Combat",
+        "category": "Physique",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "41",
+        "name": "Danse Plumes",
+        "type": "Vol",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "46",
+        "name": "Rapace",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "53",
+        "name": "Câlinerie",
+        "type": "Fée",
+        "category": "Physique",
+        "power": "90",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "59",
+        "name": "Damoclès",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "15"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "table"
@@ -1118,7 +1612,107 @@
     "evolutionNote": "",
     "image": "/images/mininerai_v5_1798236189992.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Harcèlement",
+        "type": "Insecte",
+        "category": "Spécial",
+        "power": "20",
+        "accuracy": "100",
+        "pp": "20"
+      },
+      {
+        "level": "3",
+        "name": "Boul'Armure",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "40"
+      },
+      {
+        "level": "6",
+        "name": "Coud'Boue",
+        "type": "Sol",
+        "category": "Spécial",
+        "power": "20",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "8",
+        "name": "Jet-Pierres",
+        "type": "Roche",
+        "category": "Physique",
+        "power": "50",
+        "accuracy": "90",
+        "pp": "15"
+      },
+      {
+        "level": "11",
+        "name": "Survinsecte",
+        "type": "Insecte",
+        "category": "Spécial",
+        "power": "50",
+        "accuracy": "100",
+        "pp": "20"
+      },
+      {
+        "level": "14",
+        "name": "Poliroche",
+        "type": "Roche",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "20"
+      },
+      {
+        "level": "20",
+        "name": "Ravage Rampant",
+        "type": "Insecte",
+        "category": "Physique",
+        "power": "70",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "24",
+        "name": "Rayon Gemme",
+        "type": "Roche",
+        "category": "Spécial",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "20"
+      },
+      {
+        "level": "28",
+        "name": "Onde Folie",
+        "type": "Spectre",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "33",
+        "name": "Furie-Bond",
+        "type": "Insecte",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "39",
+        "name": "Enroulement",
+        "type": "Poison",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "20"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "text"
@@ -1185,7 +1779,116 @@
     "evolutionNote": "",
     "image": "/images/masquartz_v5_1798236244398.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Harcèlement",
+        "type": "Insecte",
+        "category": "Spécial",
+        "power": "20",
+        "accuracy": "100",
+        "pp": "20"
+      },
+      {
+        "level": "3",
+        "name": "Boul'Armure",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "40"
+      },
+      {
+        "level": "6",
+        "name": "Coud'Boue",
+        "type": "Sol",
+        "category": "Spécial",
+        "power": "20",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "8",
+        "name": "Jet-Pierres",
+        "type": "Roche",
+        "category": "Physique",
+        "power": "50",
+        "accuracy": "90",
+        "pp": "15"
+      },
+      {
+        "level": "11",
+        "name": "Survinsecte",
+        "type": "Insecte",
+        "category": "Spécial",
+        "power": "50",
+        "accuracy": "100",
+        "pp": "20"
+      },
+      {
+        "level": "14",
+        "name": "Poliroche",
+        "type": "Roche",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "20"
+      },
+      {
+        "level": "20",
+        "name": "Ravage Rampant",
+        "type": "Insecte",
+        "category": "Physique",
+        "power": "70",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "Évolution",
+        "name": "Regard Médusant",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "25",
+        "name": "Rayon Gemme",
+        "type": "Roche",
+        "category": "Spécial",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "20"
+      },
+      {
+        "level": "29",
+        "name": "Onde Folie",
+        "type": "Spectre",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "34",
+        "name": "Furie-Bond",
+        "type": "Insecte",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "40",
+        "name": "Enroulement",
+        "type": "Poison",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "20"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "text"
@@ -1706,6 +2409,10 @@
       },
       {
         "name": "Chanceux",
+        "isHidden": false
+      },
+      {
+        "name": "Technicien",
         "isHidden": true
       }
     ],
@@ -1738,17 +2445,153 @@
       },
       {
         "species": "Poulopoing",
-        "condition": "Niveau 16"
+        "condition": "Niveau 14"
       },
       {
         "species": "Coqautain",
-        "condition": "Niveau 34"
+        "condition": "Niveau 35"
       }
     ],
     "evolutionNote": "",
     "image": "/images/poulaupoing_v2_1798233638990.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Écras'Face",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "Départ",
+        "name": "Groz'Yeux",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "7",
+        "name": "Regard Touchant",
+        "type": "Fée",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "10",
+        "name": "Picpic",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "35",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "13",
+        "name": "Furie",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "15",
+        "accuracy": "85",
+        "pp": "20"
+      },
+      {
+        "level": "Évolution",
+        "name": "Mach Punch",
+        "type": "Combat",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "16",
+        "name": "Double Volée",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "21",
+        "name": "Souplesse",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "75",
+        "pp": "20"
+      },
+      {
+        "level": "27",
+        "name": "Détection",
+        "type": "Combat",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "5"
+      },
+      {
+        "level": "33",
+        "name": "Plumo-Queue",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "25",
+        "accuracy": "85",
+        "pp": "10"
+      },
+      {
+        "level": "37",
+        "name": "Vendetta",
+        "type": "Combat",
+        "category": "Physique",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "43",
+        "name": "Danse Plumes",
+        "type": "Vol",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "49",
+        "name": "Rapace",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "55",
+        "name": "Câlinerie",
+        "type": "Fée",
+        "category": "Physique",
+        "power": "90",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "61",
+        "name": "Damoclès",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "15"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "text"
@@ -1773,6 +2616,10 @@
       },
       {
         "name": "Chanceux",
+        "isHidden": false
+      },
+      {
+        "name": "Technicien",
         "isHidden": true
       }
     ],
@@ -1805,17 +2652,153 @@
       },
       {
         "species": "Poulopoing",
-        "condition": "Niveau 16"
+        "condition": "Niveau 14"
       },
       {
         "species": "Coqautain",
-        "condition": "Niveau 34"
+        "condition": "Niveau 35"
       }
     ],
     "evolutionNote": "",
     "image": "/images/coqautain_v2_1798233649352.png",
     "altImages": [],
-    "moves": [],
+    "moves": [
+      {
+        "level": "Départ",
+        "name": "Écras'Face",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "Départ",
+        "name": "Groz'Yeux",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "7",
+        "name": "Regard Touchant",
+        "type": "Fée",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "30"
+      },
+      {
+        "level": "10",
+        "name": "Picpic",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "35",
+        "accuracy": "100",
+        "pp": "35"
+      },
+      {
+        "level": "13",
+        "name": "Furie",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "15",
+        "accuracy": "85",
+        "pp": "20"
+      },
+      {
+        "level": "16",
+        "name": "Double Volée",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "40",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "21",
+        "name": "Souplesse",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "80",
+        "accuracy": "75",
+        "pp": "20"
+      },
+      {
+        "level": "27",
+        "name": "Détection",
+        "type": "Combat",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "—",
+        "pp": "5"
+      },
+      {
+        "level": "33",
+        "name": "Plumo-Queue",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "25",
+        "accuracy": "85",
+        "pp": "10"
+      },
+      {
+        "level": "Évolution",
+        "name": "Vantardise",
+        "type": "Normal",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "85",
+        "pp": "15"
+      },
+      {
+        "level": "39",
+        "name": "Vendetta",
+        "type": "Combat",
+        "category": "Physique",
+        "power": "60",
+        "accuracy": "100",
+        "pp": "10"
+      },
+      {
+        "level": "45",
+        "name": "Danse Plumes",
+        "type": "Vol",
+        "category": "Statut",
+        "power": "—",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "51",
+        "name": "Rapace",
+        "type": "Vol",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "15"
+      },
+      {
+        "level": "57",
+        "name": "Câlinerie",
+        "type": "Fée",
+        "category": "Physique",
+        "power": "90",
+        "accuracy": "90",
+        "pp": "10"
+      },
+      {
+        "level": "63",
+        "name": "Damoclès",
+        "type": "Normal",
+        "category": "Physique",
+        "power": "120",
+        "accuracy": "100",
+        "pp": "15"
+      }
+    ],
     "locations": "",
     "notes": "",
     "sourceFormat": "text"

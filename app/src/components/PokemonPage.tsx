@@ -6,7 +6,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
-import type { EditableSection, Fakemon, MoveEntry } from '../types/fakemon';
+import type { EditableSection, Fakemon } from '../types/fakemon';
 import {
   ALL_TYPES,
   CATEGORY_ICONS,
@@ -20,6 +20,7 @@ import { Infobox } from './Infobox';
 import { TypePicker } from './TypeBadge';
 import { FakemonImg } from './FakemonImg';
 import { RichText } from './RichText';
+import { MovesEditor } from './MovesEditor';
 import { CAN_EDIT } from '../utils/assets';
 
 interface PokemonPageProps {
@@ -561,40 +562,11 @@ export const PokemonPage: React.FC<PokemonPageProps> = ({
 
       {editing === 'moves' ? (
         <div className="inline-editor-box">
-          {draft.moves.map((mv, idx) => (
-            <div key={idx} style={{ display: 'grid', gridTemplateColumns: '60px 1.6fr 116px 100px 60px 60px 52px 34px', gap: 6, alignItems: 'center' }}>
-              <input className="form-input" value={mv.level} placeholder="Niv." onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], level: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <input className="form-input" value={mv.name} placeholder="Capacité" onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], name: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <select className="form-select" value={mv.type} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], type: e.target.value }; setDraft({ ...draft, moves: n }); }}>
-                {ALL_TYPES.map((t) => <option key={t} value={t}>{t}</option>)}
-              </select>
-              <select className="form-select" value={mv.category} onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], category: e.target.value as MoveEntry['category'] }; setDraft({ ...draft, moves: n }); }}>
-                <option value="Physique">Physique</option>
-                <option value="Spécial">Spécial</option>
-                <option value="Statut">Statut</option>
-              </select>
-              <input className="form-input" value={mv.power} placeholder="Puiss." onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], power: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <input className="form-input" value={mv.accuracy} placeholder="Préc." onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], accuracy: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <input className="form-input" value={mv.pp} placeholder="PP" onChange={(e) => { const n = [...draft.moves]; n[idx] = { ...n[idx], pp: e.target.value }; setDraft({ ...draft, moves: n }); }} />
-              <button type="button" className="btn btn-danger btn-sm" onClick={() => setDraft({ ...draft, moves: draft.moves.filter((_, i) => i !== idx) })}>
-                <Trash2 size={12} />
-              </button>
-            </div>
-          ))}
-          <div>
-            <button
-              type="button"
-              className="btn btn-sm"
-              onClick={() =>
-                setDraft({
-                  ...draft,
-                  moves: [...draft.moves, { level: '1', name: '', type: draft.types[0] || 'Normal', category: 'Physique', power: '40', accuracy: '100', pp: '35' }],
-                })
-              }
-            >
-              <Plus size={12} /> Ajouter une capacité
-            </button>
-          </div>
+          <MovesEditor
+            moves={draft.moves}
+            defaultType={draft.types[0] || 'Normal'}
+            onChange={(moves) => setDraft({ ...draft, moves })}
+          />
           <div className="inline-editor-actions">
             <button type="button" className="btn btn-sm" onClick={cancelEdit}>Annuler</button>
             <button type="button" className="btn btn-success btn-sm" onClick={saveEdit}><Check size={13} /> Enregistrer</button>
